@@ -1,0 +1,2 @@
+OPENWEATHERMAP_API_KEY = '7f8ded5d04b8343d4139b573495548ce'
+OPENWEATHERMAP_BASE_URL = 'http://api.openweathermap.org/data/2.5'
